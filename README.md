@@ -61,7 +61,7 @@ A landing page foi direcionada à imersão após a clarificação do usuário; o
 
 O projeto tem repositório Git local na branch `main`, `.gitignore`, arquivo de dependências travadas e fluxo de verificação em `.github/workflows/ci.yml`. O fluxo gera os tipos de rotas, verifica TypeScript e compila a aplicação, sem implantar.
 
-Após autorização, crie um repositório e envie somente esta pasta de projeto (excluindo `node_modules`, `.next` e arquivos `.env`). Na Vercel, importe o repositório com o preset Next.js, Node.js 24 e os comandos padrão. Configure as variáveis acima antes do build de produção. A importação pode iniciar uma publicação: não foi executada nesta entrega.
+Repositório privado: https://github.com/jacksmarques105-JACK/nucleo-vertegra-imersao-2027. Código, imagens e guia de continuidade versionados na branch main. Na Vercel, somente após autorização de publicação, importe o repositório com o preset Next.js, Node.js 24 e os comandos padrão. Configure SITE_URL antes do build de produção. A importação pode iniciar uma publicação: não foi executada.
 
 
 Atualização visual: logo original do perfil @nucleovertegra aplicada ao topo e rodapé, comunidade identificada como organizadora e Imersão de Planejamento 2027 promovida a título principal. Logo do Instagram disponível em resolução de 150 px; não foi redesenhada. Data preservada para revisão posterior.

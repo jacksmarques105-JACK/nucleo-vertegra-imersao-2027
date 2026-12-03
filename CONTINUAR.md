@@ -51,3 +51,9 @@ TypeScript e build de produção aprovados na última revisão de animações. A
 - `public/brand/`: logos, imagens e figuras utilizadas e versões anteriores.
 
 Não é necessário guardar `node_modules` ou `.next` no GitHub: eles são recriados com a instalação e a compilação. Arquivos `.env` com configurações particulares continuam ignorados.
+
+## Cópia no GitHub
+
+Repositório privado: https://github.com/jacksmarques105-JACK/nucleo-vertegra-imersao-2027
+
+Branch de trabalho: main. Para retomar em outro computador, clone o repositório com a conta autorizada do GitHub e siga os comandos de instalação acima. A cópia remota contém o código e os arquivos do projeto; a prévia continua local e o site não foi publicado.
