@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="640" viewBox="0 0 600 640" fill="none">
+  <defs>
+    <linearGradient id="petal-a" x1="29" y1="36" x2="408" y2="502" gradientUnits="userSpaceOnUse"><stop stop-color="#e1eea3" stop-opacity=".63"/><stop offset=".6" stop-color="#8d9d58" stop-opacity=".25"/><stop offset="1" stop-color="#5b784c" stop-opacity=".09"/></linearGradient>
+    <linearGradient id="petal-b" x1="608" y1="93" x2="217" y2="511" gradientUnits="userSpaceOnUse"><stop stop-color="#cedb8b" stop-opacity=".54"/><stop offset="1" stop-color="#85a46b" stop-opacity=".13"/></linearGradient>
+    <linearGradient id="petal-c" x1="302" y1="642" x2="368" y2="213" gradientUnits="userSpaceOnUse"><stop stop-color="#d3e690" stop-opacity=".49"/><stop offset="1" stop-color="#9db56a" stop-opacity=".08"/></linearGradient>
+    <radialGradient id="ground"><stop stop-color="#244634"/><stop offset="1" stop-color="#00271d"/></radialGradient>
+    <radialGradient id="core"><stop stop-color="#e1eea3" stop-opacity=".6"/><stop offset=".23" stop-color="#baca7d" stop-opacity=".18"/><stop offset="1" stop-color="#baca7d" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#ground)" d="M0 0h600v640H0z"/>
+  <!-- Três formas diferentes compartilham o mesmo centro. -->
+  <path d="M-68 73C29-31 159 0 236 74c80 76 117 181 109 275-8 105-83 149-161 104C92 400 51 310-4 249-65 182-121 131-68 73Z" fill="url(#petal-a)" stroke="#e1eea3" stroke-opacity=".47" stroke-width="1.2"/>
+  <path d="M673 125C624 20 501 39 411 101c-83 57-157 138-179 235-25 109 25 167 114 140 97-29 167-102 238-149 79-52 130-113 89-202Z" fill="url(#petal-b)" stroke="#e1eea3" stroke-opacity=".4" stroke-width="1.2"/>
+  <path d="M400 696C520 672 551 554 498 456c-48-89-125-167-215-183-103-19-161 48-123 134 40 90 54 159 83 218 32 64 81 86 157 71Z" fill="url(#petal-c)" stroke="#e1eea3" stroke-opacity=".38" stroke-width="1.2"/>
+  <!-- Os contornos internos repetem o gesto orgânico da marca. -->
+  <path d="M-23 70C75 40 141 107 206 191c64 81 90 159 76 205-18 60-76 35-124-13C97 321 51 246 12 201-26 157-57 112-23 70Z" stroke="#e1eea3" stroke-opacity=".19"/>
+  <path d="M620 148C558 75 475 130 414 179c-72 58-127 129-123 184 5 62 57 60 110 24 65-44 117-90 160-125 48-40 85-85 59-114Z" stroke="#e1eea3" stroke-opacity=".19"/>
+  <path d="M398 633C471 602 460 520 413 458c-53-70-99-110-145-109-59 2-59 51-29 106 36 65 53 103 71 137 20 37 48 58 88 41Z" stroke="#e1eea3" stroke-opacity=".2"/>
+  <circle cx="293" cy="336" r="88" fill="url(#core)"/>
+  <g stroke="#d8e79a" stroke-opacity=".3" stroke-width="1.1">
+    <path d="M72 124C111 237 204 303 293 336M522 183C456 255 374 307 293 336M389 563C359 467 325 396 293 336"/>
+    <circle cx="72" cy="124" r="5" fill="#cbdc8a" fill-opacity=".65"/>
+    <circle cx="522" cy="183" r="5" fill="#cbdc8a" fill-opacity=".65"/>
+    <circle cx="389" cy="563" r="5" fill="#cbdc8a" fill-opacity=".65"/>
+    <circle cx="293" cy="336" r="10"/>
+  </g>
+</svg>
